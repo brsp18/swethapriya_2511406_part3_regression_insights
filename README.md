@@ -106,3 +106,18 @@ Two simple linear regression models were created.
 - The overall regression model was not significant (F(1,318) = 1.355, p = 0.245), and the model explained only 0.42% of the variation in monthly sales (R² = 0.004).
 - Therefore, there is insufficient evidence to conclude that customer ratings have a meaningful impact on monthly sales.
 
+# Model comparison summary
+1. The multiple regression model provides a substantially better explanation of monthly sales than the simple regression model. 
+2. Marketing spend, footfall, and average discount percentage were all statistically significant predictors, making the multiple regression model the preferred approach for supporting business decision-making. 
+3. The multiple regression model explains approximately 78.5% of the variation in monthly sales, compared with 16.7% for the simple regression model.
+
+# Final model selected
+The multiple regression model is recommended because it explains 78.5% of the variation in monthly sales and shows that footfall, marketing spend, and average discount percentage are the key factors associated with sales performance. Leadership should focus on increasing customer footfall, investing in effective marketing, and reviewing discount strategies, while keeping in mind that regression shows relationships between variables but does not prove that one factor directly causes changes in sales.
+
+# Business Recommendations
+Focus on increasing customer footfall through targeted marketing campaigns, promotions, and loyalty programs, as footfall showed the strongest positive association with monthly sales.
+Review and optimize the discount strategy to ensure discounts are offered strategically rather than routinely, while continuing to invest in effective marketing activities.
+
+# Assumptions and Limitations
+The regression model identifies associations between variables and monthly sales, but it does not prove that these factors directly cause changes in sales.
+The model explains 78.5% of the variation in monthly sales, meaning other factors such as inventory availability, store management, local competition, and seasonal effects may also influence sales but were not included in the analysis.
